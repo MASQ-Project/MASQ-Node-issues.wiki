@@ -1,4 +1,4 @@
-# ENCRYPTION - DEFINED:
+# ENCRYPTION METHODS - EXPLAINED:
 
 The following describes different levels of encryption and how it relates to MASQNode
 
