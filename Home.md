@@ -1,3 +1,5 @@
+![Masq-Medium-White.png](https://masq.ai/wp-content/uploads/2019/10/Masq_Sizes_Mediam-White.png)
+
 # Welcome to the MASQ Wiki!
 
 Feel free to navigate the pages on the right, as we build out the content and add new Pages.
