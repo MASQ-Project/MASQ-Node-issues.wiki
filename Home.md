@@ -1,6 +1,7 @@
 [//]: ![MASQ_Logo_Gold.png](https://github.com/MASQ-Project/Node/blob/master/MASQ_Logo_Gold.png)
 
-# Welcome to the MASQ Node Wiki!
+# MASQ Wiki has migrated over to [Gitbook!](https://masq.gitbook.io/docs/)
+## Head there to see all the documentation and user guides
 
 MASQ Node is the foundation of the MASQ Network.
 
@@ -14,19 +15,10 @@ This solution differs greatly from the traditional VPN approach and the Tor netw
 
 ----------
 
-### Feel free to navigate the pages on the right, as we build out the content and add new Pages.
-
-Coming soon:
- - A Beginner's guide to running Node
- - FAQ page
- - Educational pages on the technology 'behind the MASQ'
- - Developer on-boarding process
- - Details to learn Rust and how to contribute to the project!
-
-For those interested in Developer on-boarding, please check out our [Cadence], [Columns], [Contributing] & [Practice] write-ups in our Node repo.
+### For those interested in Developer on-boarding, please check out our [Cadence], [Columns], [Contributing] & [Practice] write-ups in our Node repo.
 
 
-(c) 2019-2020 MASQ Project (see credit and [LICENSE.md](https://github.com/MASQ-Project/Node/blob/master/LICENSE) for details)
+(c) 2019-2021 MASQ Project (see credit and [LICENSE.md](https://github.com/MASQ-Project/Node/blob/master/LICENSE) for details)
 
 [//]: # (Links for the write-ups)
 
