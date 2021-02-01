@@ -1,6 +1,6 @@
 [//]: ![MASQ_Logo_Gold.png](https://github.com/MASQ-Project/Node/blob/master/MASQ_Logo_Gold.png)
 
-# MASQ Wiki has migrated over to [Gitbook!](https://masq.gitbook.io/docs/)
+# MASQ Wiki has migrated over to [Gitbook!](https://docs.masq.ai)
 ## Head there to see all the documentation and user guides
 
 MASQ Node is the foundation of the MASQ Network.
